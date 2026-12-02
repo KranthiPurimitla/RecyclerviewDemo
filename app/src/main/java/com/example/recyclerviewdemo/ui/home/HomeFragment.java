@@ -53,25 +53,25 @@ public class HomeFragment extends Fragment {
     private ArrayList<Contacts> getdata()
     {
         ArrayList<Contacts> list = new ArrayList<>();
-        Contacts c1=new Contacts("Harish","9491637236", R.drawable.mycontact);
+        Contacts c1=new Contacts("Example Contact","0000000000", R.drawable.mycontact);
         list.add(c1);
-        Contacts c2=new Contacts("Harish","9491637236", R.drawable.img_1);
+        Contacts c2=new Contacts("Example Contact","0000000000", R.drawable.img_1);
         list.add(c2);
-        Contacts c3=new Contacts("Harish","9491637236", R.drawable.img_2);
+        Contacts c3=new Contacts("Example Contact","0000000000", R.drawable.img_2);
         list.add(c3);
-        Contacts c4=new Contacts("Harish","9491637236", R.drawable.img_3);
+        Contacts c4=new Contacts("Example Contact","0000000000", R.drawable.img_3);
         list.add(c4);
-        Contacts c5=new Contacts("Harish","9491637236", R.drawable.img_4);
+        Contacts c5=new Contacts("Example Contact","0000000000", R.drawable.img_4);
         list.add(c5);
-        Contacts c6=new Contacts("Harish","9491637236", R.drawable.img_5);
+        Contacts c6=new Contacts("Example Contact","0000000000", R.drawable.img_5);
         list.add(c6);
-        Contacts c7=new Contacts("Harish","9491637236", R.drawable.mycontact);
+        Contacts c7=new Contacts("Example Contact","0000000000", R.drawable.mycontact);
         list.add(c7);
-        Contacts c8=new Contacts("Harish","9491637236", R.drawable.mycontact);
+        Contacts c8=new Contacts("Example Contact","0000000000", R.drawable.mycontact);
         list.add(c8);
-        Contacts c9=new Contacts("Harish","9491637236", R.drawable.img_1);
+        Contacts c9=new Contacts("Example Contact","0000000000", R.drawable.img_1);
         list.add(c9);
-        Contacts c10=new Contacts("Harish","9491637236", R.drawable.mycontact);
+        Contacts c10=new Contacts("Example Contact","0000000000", R.drawable.mycontact);
         list.add(c10);
 
         return list ;
