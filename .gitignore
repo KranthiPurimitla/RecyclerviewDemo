@@ -1,0 +1,26 @@
+# Generated build state and local SDK configuration
+.gradle/
+**/build/
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Generated Android Studio metadata; keep shared project configuration
+.idea/caches/
+.idea/libraries/
+.idea/modules/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+*.iml
+
+# Local credentials, signing material and OS files
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+.DS_Store
